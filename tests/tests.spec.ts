@@ -37,8 +37,10 @@ import { test, expect } from '@playwright/test';
 
     const body = await res.text();
     expect(body).toContain('<loc>https://alexandre.machado.cc/</loc>');
-    expect(body).toContain('<loc>https://alexandre.machado.cc/audio-blackbox/</loc>');
-    expect((body.match(/<url>/g) || []).length).toBe(2);
+    // Audio Blackbox moved to its own host (audioblackbox.machado.cc), which publishes its
+    // own sitemap; a sitemap may only list URLs of its own host, never a redirecting one.
+    expect(body).not.toContain('audio-blackbox');
+    expect((body.match(/<url>/g) || []).length).toBe(1);
   });
 
   test(`${testEnvironment}: serves llms.txt`, async ({ request }) => {
