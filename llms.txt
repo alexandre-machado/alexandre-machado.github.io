@@ -5,7 +5,7 @@
 
 ## Projects
 
-- [Audio Blackbox](https://alexandre.machado.cc/audio-blackbox/): free, open-source (GPL-3.0) Android app that keeps the last minutes of sound in a rolling RAM buffer and writes them to local storage only when the user taps Save. No INTERNET permission, so audio never leaves the device. Android 10 and newer.
+- [Audio Blackbox](https://alexandre.machado.cc/audio-blackbox/): open-source (GPL-3.0) Android app that keeps the last minutes of sound in a rolling RAM buffer and writes them to local storage when the user taps Save or starts Live. Recorded audio never leaves the device: no account, no cloud, no ads, and no usage analytics sent by the app itself. Free on Google Play, with an optional one-time Pro unlock for unlimited live recording. Android 10 and newer.
 - [Audio Blackbox llms.txt](https://alexandre.machado.cc/audio-blackbox/llms.txt): dedicated, authoritative LLM summary of the app (prefer this over the line above for app facts).
 - [Audio Blackbox on Google Play](https://play.google.com/store/apps/details?id=cc.machado.audioblackbox): install the app (free).
 - [Audio Blackbox source code](https://github.com/alexandre-machado/audio-blackbox): GitHub repository with the app's source code.
